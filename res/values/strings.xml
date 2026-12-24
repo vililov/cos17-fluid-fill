@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">COS17 Fluid Fill</string>
+    <string name="module_description">Fluid Cloud: фон карточки при долгом нажатии заливается из центра плавно, вместо мгновенного сплошного цвета.</string>
+
+    <string-array name="xposed_scope">
+        <item>com.android.systemui</item>
+    </string-array>
+</resources>
